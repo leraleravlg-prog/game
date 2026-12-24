@@ -18,8 +18,10 @@ func _ready() -> void:
 	knob.position = Vector2(21, 21)
 	stick.add_child(knob)
 	add_child(stick)
-	_btn("attack", Vector2(520, 212), 26)
-	_btn("jump", Vector2(576, 176), 20)
+	_btn("attack", Vector2(528, 208), 26)
+	_btn("parry", Vector2(470, 244), 20)
+	_btn("jump", Vector2(586, 178), 20)
+	_btn("flask", Vector2(474, 186), 17)
 
 func _btn(what: String, pos: Vector2, r: float) -> void:
 	var b := Button.new()
