@@ -5,18 +5,9 @@ config/name="Penitence"
 run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
 
-[autoload]
-Touch="*res://autoload/touch.gd"
-Flags="*res://autoload/flags.gd"
-GameState="*res://autoload/game_state.gd"
-RoomManager="*res://autoload/room_manager.gd"
-SafeArea="*res://autoload/safe_area.gd"
-
 [display]
 window/size/viewport_width=640
 window/size/viewport_height=288
-window/size/window_width_override=1280
-window/size/window_height_override=576
 window/handheld/orientation=0
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep"
